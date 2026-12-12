@@ -1,0 +1,27 @@
+# Build trees
+build/
+build-fuzz/
+out/
+.vs/
+
+# Editors, tools and local scratch
+.vscode/
+.idea/
+CMakeUserPresets.json
+*.user
+__pycache__/
+*.pyc
+reference/
+
+# Event logs are evidence: never commit them. Regenerate the test samples
+# with scripts/collect-samples.ps1.
+*.evtx
+
+# Fuzzing output stays local: the corpora are built from the machine's own
+# logs and provider binaries (scripts/make_fuzz_corpus.py,
+# scripts/make_extra_corpus.py, scripts/collect-wevt-corpus.ps1).
+fuzz/corpus/
+fuzz/findings/
+fuzz/logs/
+# libFuzzer -jobs worker logs, should one ever be started from elsewhere.
+fuzz-*.log
